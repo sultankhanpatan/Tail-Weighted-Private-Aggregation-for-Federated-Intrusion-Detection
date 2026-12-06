@@ -1,0 +1,24 @@
+{
+  "name": "03_matched_lr_noise",
+  "engine_exp": "10",
+  "description": "TWPA vs DP-FedAvg at the same learning rate and the same noise. Variants: dpfedavg (static sigma), twpa_fixed_noise (no adaptive noise), dpfedavg_sigma_twpa (DP-FedAvg with TWPA's sigma_0 plan), twpa (full). Each run at both methods' tuned lr, eps 2/4/8.",
+  "expected_runs": 360,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "workers": 6,
+  "device": "cuda",
+  "threads": 2,
+  "can_csv": "F:/TWPA/CAN_Intrusion_Dataset.csv",
+  "uav_csv": "F:/TWPA/UAVIDS-2025_0.csv",
+  "tuned_lr_file": "tuned_original_paper.json"
+}

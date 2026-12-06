@@ -1,0 +1,14 @@
+2026-12-05 14:52:39  run_all start (6 experiments)
+2026-12-05 14:52:39  START 01_dpqffl
+2026-12-05 16:01:52  END   01_dpqffl exit=0  hours=1.15
+2026-12-05 16:01:52  START 02_table9_lambda_wmax_10seeds
+2026-12-05 20:10:52  END   02_table9_lambda_wmax_10seeds exit=0  hours=4.15
+2026-12-05 20:10:52  START 03_matched_lr_noise
+2026-12-05 23:27:46  END   03_matched_lr_noise exit=0  hours=3.28
+2026-12-05 23:27:46  START 04_adaptive_poisoning
+2026-12-06 00:58:10  END   04_adaptive_poisoning exit=0  hours=1.51
+2026-12-06 00:58:10  START 05_uav_file_order_split
+2026-12-06 01:48:04  END   05_uav_file_order_split exit=0  hours=0.83
+2026-12-06 01:48:04  START 06_T200_rounds
+2026-12-06 10:15:39  END   06_T200_rounds exit=0  hours=8.46
+2026-12-06 10:15:39  run_all finished

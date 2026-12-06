@@ -1,0 +1,7 @@
+dataset,setting,reference,other,metric,n,mean_diff,p,cohen_dz,p_holm
+can,overhead|cuda,twpa,dpfedavg,worst_recall,3,0.10294319905262693,0.75,0.4572987583285097,0.75
+can,overhead|cuda,twpa,dpfedavg,macro_f1,3,0.031272629089317855,1.0,0.20935594744948446,1.0
+can,overhead|cuda,twpa,dpfedavg,far,3,0.060346040230693454,0.75,0.1378956448968319,0.75
+uav,overhead|cuda,twpa,dpfedavg,worst_recall,3,0.008231396012916304,1.0,0.029590849972091438,1.0
+uav,overhead|cuda,twpa,dpfedavg,macro_f1,3,-0.008188711852135691,1.0,-0.07237163727398806,1.0
+uav,overhead|cuda,twpa,dpfedavg,far,3,-0.004499915095941595,1.0,-0.3858552777019796,1.0

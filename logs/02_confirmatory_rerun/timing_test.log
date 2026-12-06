@@ -1,0 +1,46 @@
+﻿[exp timing_can] 6 runs, 0 cached, 6 to run
+python.exe : W1205 14:46:48.722000 44028 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects 
+are currently not supported in Windows or MacOs.
+At line:1 char:328
++ ... ision_runs; & "C:\Program Files\Python311\python.exe" -u timing_test. ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1205 14:46:48....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+W1205 14:46:48.728000 43392 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+W1205 14:46:48.735000 38048 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+W1205 14:46:48.735000 46976 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+W1205 14:46:48.745000 38420 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+W1205 14:46:48.747000 35480 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+  [1/6 ETA 0.3h] can lam=0.0 wmax=10.0 eps=4 seed=0: ok worst=0.1329 f1=0.4091 (224s)
+  [2/6 ETA 0.1h] can lam=0.0 wmax=None eps=4 seed=0: ok worst=0.1329 f1=0.4088 (225s)
+  [3/6 ETA 0.1h] can lam=0.0 wmax=3.0 eps=4 seed=0: ok worst=0.1329 f1=0.4092 (225s)
+  [4/6 ETA 0.0h] can lam=0.0 wmax=2.0 eps=4 seed=0: ok worst=0.1329 f1=0.4091 (225s)
+  [5/6 ETA 0.0h] can lam=0.0 wmax=5.0 eps=4 seed=0: ok worst=0.1329 f1=0.4091 (225s)
+  [6/6 ETA 0.0h] can lam=0.25 wmax=2.0 eps=4 seed=0: ok worst=0.1070 f1=0.3780 (226s)
+[timing] can: 6 runs in parallel took 230s wall -> 38.4s per run
+[exp timing_uav] 6 runs, 0 cached, 6 to run
+W1205 14:50:38.501000 40308 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+W1205 14:50:38.501000 30684 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+W1205 14:50:38.517000 31636 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+W1205 14:50:38.517000 42932 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+W1205 14:50:38.517000 42648 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+W1205 14:50:38.533000 34860 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently 
+not supported in Windows or MacOs.
+  [1/6 ETA 0.2h] uav lam=0.0 wmax=5.0 eps=4 seed=0: ok worst=0.5716 f1=0.7253 (112s)
+  [2/6 ETA 0.1h] uav lam=0.0 wmax=None eps=4 seed=0: ok worst=0.5716 f1=0.7253 (112s)
+  [3/6 ETA 0.0h] uav lam=0.0 wmax=3.0 eps=4 seed=0: ok worst=0.5716 f1=0.7253 (112s)
+  [4/6 ETA 0.0h] uav lam=0.0 wmax=10.0 eps=4 seed=0: ok worst=0.5716 f1=0.7253 (112s)
+  [5/6 ETA 0.0h] uav lam=0.25 wmax=2.0 eps=4 seed=0: ok worst=0.5658 f1=0.7239 (112s)
+  [6/6 ETA 0.0h] uav lam=0.0 wmax=2.0 eps=4 seed=0: ok worst=0.5716 f1=0.7253 (112s)
+[timing] uav: 6 runs in parallel took 116s wall -> 19.4s per run

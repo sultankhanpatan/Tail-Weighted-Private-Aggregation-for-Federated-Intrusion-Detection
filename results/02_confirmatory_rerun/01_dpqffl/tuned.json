@@ -1,0 +1,60 @@
+{
+  "can": {
+    "fedavg": {
+      "lr": 0.2
+    },
+    "dpfedavg": {
+      "lr": 0.05
+    },
+    "dpfedavg_adaclip": {
+      "lr": 0.02
+    },
+    "dpfedprox": {
+      "lr": 0.05
+    },
+    "dpscaffold": {
+      "lr": 0.1
+    },
+    "dpfedavg_focal": {
+      "lr": 0.05
+    },
+    "dpglobaladapt": {
+      "lr": 0.1
+    },
+    "dpqffl": {
+      "lr": 0.2
+    },
+    "twpa": {
+      "lr": 0.1
+    }
+  },
+  "uav": {
+    "fedavg": {
+      "lr": 0.2
+    },
+    "dpfedavg": {
+      "lr": 0.2
+    },
+    "dpfedavg_adaclip": {
+      "lr": 0.2
+    },
+    "dpfedprox": {
+      "lr": 0.2
+    },
+    "dpscaffold": {
+      "lr": 0.2
+    },
+    "dpfedavg_focal": {
+      "lr": 0.1
+    },
+    "dpglobaladapt": {
+      "lr": 0.05
+    },
+    "dpqffl": {
+      "lr": 0.2
+    },
+    "twpa": {
+      "lr": 0.2
+    }
+  }
+}

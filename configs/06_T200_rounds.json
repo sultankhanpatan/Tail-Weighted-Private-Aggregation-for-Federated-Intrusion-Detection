@@ -1,0 +1,24 @@
+{
+  "name": "06_T200_rounds",
+  "engine_exp": "12",
+  "description": "Main setting with T=200 rounds instead of 60, all 9 methods, eps=4 (FedAvg non-private), both datasets. lr re-tuned at T=200 for every method on validation: 4 lr x 2 validation seeds. DP noise is recalibrated for 200 rounds so eps is unchanged.",
+  "expected_runs": 324,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "workers": 6,
+  "device": "cuda",
+  "threads": 2,
+  "can_csv": "F:/TWPA/CAN_Intrusion_Dataset.csv",
+  "uav_csv": "F:/TWPA/UAVIDS-2025_0.csv",
+  "tuned_lr_file": "tuned_original_paper.json"
+}

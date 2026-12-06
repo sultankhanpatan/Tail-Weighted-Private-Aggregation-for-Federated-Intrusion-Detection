@@ -1,0 +1,24 @@
+{
+  "name": "01_dpqffl",
+  "engine_exp": "11",
+  "description": "DP-qFFL with q=0.1 and q=0.5 at eps 2/4/8. lr tuned per (dataset, q) on validation: 4 lr {0.02,0.05,0.1,0.2} x 2 validation seeds {100,101}, the same budget every method got in the original tuning. Score = validation worst-class recall, then macro-F1.",
+  "expected_runs": 152,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "workers": 6,
+  "device": "cuda",
+  "threads": 2,
+  "can_csv": "F:/TWPA/CAN_Intrusion_Dataset.csv",
+  "uav_csv": "F:/TWPA/UAVIDS-2025_0.csv",
+  "tuned_lr_file": "tuned_original_paper.json"
+}
